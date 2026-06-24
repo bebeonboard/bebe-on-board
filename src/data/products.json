@@ -1,0 +1,308 @@
+[
+  {
+    "id": "uppababy-vista-v3",
+    "category": "strollers",
+    "subcategory": "full-size",
+    "name": "UPPAbaby Vista V3",
+    "brand": "UPPAbaby",
+    "price": 1099,
+    "priceRange": "$500+",
+    "bestFor": "Best for families planning multiple children or seeking maximum versatility in a single frame.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "configuration": "Single → Double",
+      "ageRange": "Birth–50 lbs",
+      "feature": "Magnetic harness buckle, all-day canopy, huge basket"
+    },
+    "tags": ["suburban", "standard", "car-seat-compatible", "newborn", "premium", "double", "somewhat-easy"],
+    "image": null
+  },
+  {
+    "id": "nuna-mixx-next",
+    "category": "strollers",
+    "subcategory": "full-size",
+    "name": "Nuna MIXX Next",
+    "brand": "Nuna",
+    "price": 999,
+    "priceRange": "$500+",
+    "bestFor": "Best for premium all-terrain performance with a magnetic one-hand fold and merino wool insert.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "configuration": "Single",
+      "ageRange": "Birth–50 lbs",
+      "feature": "Magnetic harness, merino insert, all-wheel suspension"
+    },
+    "tags": ["suburban", "urban", "standard", "car-seat-compatible", "newborn", "premium", "somewhat-easy"],
+    "image": null
+  },
+  {
+    "id": "bugaboo-fox-5",
+    "category": "strollers",
+    "subcategory": "full-size",
+    "name": "Bugaboo Fox 5",
+    "brand": "Bugaboo",
+    "price": 1299,
+    "priceRange": "$500+",
+    "bestFor": "Best for parents who prioritize ride quality and European design above all else.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "configuration": "Single",
+      "ageRange": "Birth–50 lbs",
+      "feature": "Full suspension, one-hand fold, premium materials"
+    },
+    "tags": ["suburban", "urban", "standard", "car-seat-compatible", "newborn", "premium", "somewhat-easy"],
+    "image": null
+  },
+  {
+    "id": "cybex-priam",
+    "category": "strollers",
+    "subcategory": "full-size",
+    "name": "Cybex Priam",
+    "brand": "Cybex",
+    "price": 1299,
+    "priceRange": "$500+",
+    "bestFor": "Best for design-conscious parents who want a distinctive aesthetic with full travel-system capability.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "configuration": "Single",
+      "ageRange": "Birth–50 lbs",
+      "feature": "Fashion-forward design, modular seat, CYBEX travel-system compatible"
+    },
+    "tags": ["suburban", "urban", "standard", "car-seat-compatible", "newborn", "premium", "somewhat-easy"],
+    "image": null
+  },
+  {
+    "id": "stokke-yoyo3",
+    "category": "strollers",
+    "subcategory": "compact",
+    "name": "Stokke YOYO3",
+    "brand": "Stokke",
+    "price": 599,
+    "priceRange": "$500+",
+    "bestFor": "Best for apartment living, frequent travelers, or as a premium compact second stroller.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "weight": "13.9 lbs",
+      "ageRange": "0–4 yrs (with newborn pack)",
+      "foldType": "Compact — overhead-bin capable"
+    },
+    "tags": ["urban", "compact", "travel", "car-seat-compatible", "newborn", "premium", "somewhat-easy"],
+    "image": null
+  },
+  {
+    "id": "doona",
+    "category": "strollers",
+    "subcategory": "specialty",
+    "name": "Doona",
+    "brand": "Doona",
+    "price": 699,
+    "priceRange": "$500+",
+    "bestFor": "Best for urban apartment living or simplified travel — the only infant car seat that converts to a stroller.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "weight": "16.3 lbs",
+      "ageRange": "4–35 lbs",
+      "note": "Certified infant car seat + stroller in one — no separate base needed"
+    },
+    "tags": ["travel", "urban", "compact", "car-seat-compatible", "newborn", "very-easy", "premium"],
+    "image": null
+  },
+  {
+    "id": "mockingbird-single-3",
+    "category": "strollers",
+    "subcategory": "value",
+    "name": "Mockingbird Single 3.0",
+    "brand": "Mockingbird",
+    "price": 395,
+    "priceRange": "$300–$500",
+    "bestFor": "Best for families wanting premium features and quality at a more accessible direct-to-consumer price.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "configuration": "Single → Double (with second seat)",
+      "ageRange": "Birth–45 lbs",
+      "feature": "Premium materials, click-in car seat compatible, magnetic buckle"
+    },
+    "tags": ["suburban", "standard", "car-seat-compatible", "newborn", "budget-mid", "somewhat-easy"],
+    "image": null
+  },
+
+  {
+    "id": "nuna-pipa-rx",
+    "category": "car-seats",
+    "name": "Nuna PIPA RX",
+    "brand": "Nuna",
+    "price": 499,
+    "priceRange": "$300–$500",
+    "bestFor": "Best when ultra-light handling and premium feel matter most — pairs with nearly every major stroller brand.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "type": "Infant-only",
+      "weightRange": "4–32 lbs",
+      "installMethod": "Rigid LATCH + anti-rebound bar",
+      "greenguardGold": true
+    },
+    "tags": ["infant-only", "latch", "lightweight", "very-easy", "budget-mid", "newborn", "suburban", "urban"],
+    "image": null
+  },
+  {
+    "id": "uppababy-mesa-max",
+    "category": "car-seats",
+    "name": "UPPAbaby MESA Max",
+    "brand": "UPPAbaby",
+    "price": 549,
+    "priceRange": "$500+",
+    "bestFor": "Best for UPPAbaby Vista or Cruz owners — the native travel-system pair with load-leg safety technology.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "type": "Infant-only",
+      "weightRange": "4–35 lbs",
+      "installMethod": "SmartSecure LATCH + load leg",
+      "greenguardGold": true
+    },
+    "tags": ["infant-only", "latch", "very-easy", "premium", "newborn", "suburban"],
+    "image": null
+  },
+  {
+    "id": "nuna-rava",
+    "category": "car-seats",
+    "name": "Nuna RAVA",
+    "brand": "Nuna",
+    "price": 549,
+    "priceRange": "$500+",
+    "bestFor": "Best for parents who want a convertible seat that rear-faces to the highest limits with premium materials and fit.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "type": "Convertible",
+      "weightRange": "Rear 3–50 lbs · Forward 25–65 lbs",
+      "installMethod": "LATCH + seatbelt",
+      "greenguardGold": true
+    },
+    "tags": ["convertible", "latch", "seatbelt", "somewhat-easy", "premium", "newborn", "suburban"],
+    "image": null
+  },
+  {
+    "id": "clek-foonf",
+    "category": "car-seats",
+    "name": "Clek Foonf",
+    "brand": "Clek",
+    "price": 599,
+    "priceRange": "$500+",
+    "bestFor": "Best for families needing three car seats across, extended rear-facing, or the narrowest premium convertible available.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "type": "Convertible",
+      "weightRange": "Rear 14–50 lbs · Forward 22–65 lbs",
+      "installMethod": "Rigid LATCH + seatbelt",
+      "feature": "Narrowest rigid-LATCH convertible, 3-across capable"
+    },
+    "tags": ["convertible", "latch", "somewhat-easy", "premium", "newborn", "suburban"],
+    "image": null
+  },
+  {
+    "id": "cybex-sirona-sensorsafe",
+    "category": "car-seats",
+    "name": "Cybex Sirona Sensorsafe",
+    "brand": "Cybex",
+    "price": 399,
+    "priceRange": "$300–$500",
+    "bestFor": "Best for tech-forward parents who want smart safety monitoring alongside premium European engineering.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "type": "Convertible",
+      "weightRange": "Rear 4–40 lbs · Forward 22–65 lbs",
+      "installMethod": "LATCH + seatbelt",
+      "feature": "SensorSafe chest clip sends alerts to parent's phone"
+    },
+    "tags": ["convertible", "latch", "seatbelt", "somewhat-easy", "budget-mid", "newborn", "suburban", "urban"],
+    "image": null
+  },
+
+  {
+    "id": "ergobaby-omni-breeze",
+    "category": "carriers",
+    "name": "Ergobaby Omni Breeze",
+    "brand": "Ergobaby",
+    "price": 180,
+    "priceRange": "$100–$300",
+    "bestFor": "Best for parents wanting the proven flagship structured carrier with maximum breathability in all carry positions.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "style": "Structured SSC",
+      "weightRange": "7–45 lbs",
+      "positions": ["front-inward", "front-outward", "hip", "back"],
+      "feature": "SoftFlex mesh, newborn-ready without insert"
+    },
+    "tags": ["structured", "front", "back", "hip", "newborn", "somewhat-easy", "active", "suburban", "budget-mid"],
+    "image": null
+  },
+  {
+    "id": "solly-baby-wrap",
+    "category": "carriers",
+    "name": "Solly Baby Wrap",
+    "brand": "Solly Baby",
+    "price": 128,
+    "priceRange": "$100–$300",
+    "bestFor": "Best for the newborn cuddle phase — breathable, feather-light, and beautifully designed for the first few months.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "style": "Stretchy wrap",
+      "weightRange": "8–25 lbs",
+      "positions": ["front-inward"],
+      "feature": "TENCEL modal fabric, machine washable, no insert needed"
+    },
+    "tags": ["wrap", "front", "newborn", "compact", "somewhat-easy", "urban", "suburban", "budget-mid"],
+    "image": null
+  },
+  {
+    "id": "babybjorn-mini",
+    "category": "carriers",
+    "name": "BabyBjörn Mini",
+    "brand": "BabyBjörn",
+    "price": 120,
+    "priceRange": "$100–$300",
+    "bestFor": "Best for parents wanting a structured, quick-on carrier for the newborn phase — no learning curve, no wrapping.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "style": "Structured SSC",
+      "weightRange": "7–24 lbs",
+      "positions": ["front-inward", "front-outward"],
+      "feature": "Newborn-only design, no insert needed, quick buckles"
+    },
+    "tags": ["structured", "front", "newborn", "compact", "very-easy", "urban", "suburban", "budget-mid"],
+    "image": null
+  },
+  {
+    "id": "artipoppe-zeitgeist",
+    "category": "carriers",
+    "name": "Artipoppe Zeitgeist",
+    "brand": "Artipoppe",
+    "price": 289,
+    "priceRange": "$100–$300",
+    "bestFor": "Best for parents seeking the ultimate luxury carrier experience — sustainably woven, designed to be worn and displayed.",
+    "pros": [],
+    "cons": [],
+    "specs": {
+      "style": "Structured SSC",
+      "weightRange": "8–45 lbs",
+      "positions": ["front-inward", "back"],
+      "feature": "Woven luxury fabric, ergonomic buckle carrier, sustainable production"
+    },
+    "tags": ["structured", "front", "back", "newborn", "somewhat-easy", "suburban", "urban", "budget-mid"],
+    "image": null
+  }
+]

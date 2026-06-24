@@ -1,0 +1,96 @@
+<svg width="320" height="90" viewBox="0 0 320 90" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Icon group — 3px top padding -->
+  <g transform="translate(0, 3)">
+
+    <!-- ===== SMALL STORK (supporting accent, left) ===== -->
+
+    <!-- Body -->
+    <ellipse cx="15" cy="52" rx="8" ry="5"
+             fill="#1B2E4B" transform="rotate(-8, 15, 52)"/>
+
+    <!-- Wing highlight -->
+    <path d="M 8 49 Q 15 44 22 49"
+          fill="none" stroke="white" stroke-width="1"
+          stroke-linecap="round" opacity="0.3"/>
+
+    <!-- Tail feathers -->
+    <path d="M 8 52 L 2 56"  stroke="#1B2E4B" stroke-width="2"   stroke-linecap="round"/>
+    <path d="M 8 54 L 1 60"  stroke="#1B2E4B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Neck (thin bezier up to small head) -->
+    <path d="M 21 47 C 25 39, 27 33, 30 29"
+          stroke="#1B2E4B" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+    <!-- Head -->
+    <circle cx="33" cy="26" r="3.5" fill="#1B2E4B"/>
+
+    <!-- Beak (pointing right toward stroller) -->
+    <path d="M 36.5 25.5 L 41 23"
+          stroke="#1B2E4B" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Bundle string -->
+    <line x1="40" y1="23" x2="40" y2="29"
+          stroke="#1B2E4B" stroke-width="1"/>
+
+    <!-- Bundle / swaddle (sand, small) -->
+    <circle cx="40" cy="33" r="4" fill="#C9B99A"/>
+    <!-- Knot -->
+    <path d="M 36 29 Q 40 26 44 29"
+          fill="none" stroke="#C9B99A" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Back leg (planted) -->
+    <path d="M 14 57 L 14 71" stroke="#1B2E4B" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 9 71  L 19 71" stroke="#1B2E4B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- Front leg (walking stride) -->
+    <path d="M 18 57 L 21 68" stroke="#1B2E4B" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 17 68 L 25 68" stroke="#1B2E4B" stroke-width="1.5" stroke-linecap="round"/>
+
+    <!-- ===== MAIN STROLLER (hero element, right) ===== -->
+
+    <!-- Canopy / hood (sand) -->
+    <path d="M 55 41 Q 76 17 97 41 Z" fill="#C9B99A"/>
+
+    <!-- Seat / body (sage green) -->
+    <rect x="55" y="41" width="42" height="24" rx="8" fill="#7D9B7A"/>
+
+    <!-- Handle (navy) -->
+    <line x1="97" y1="41" x2="107" y2="21"
+          stroke="#1B2E4B" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Axle (sand) -->
+    <line x1="64" y1="71" x2="88" y2="71"
+          stroke="#C9B99A" stroke-width="2"/>
+
+    <!-- Front wheel -->
+    <circle cx="64" cy="72" r="10" fill="none" stroke="#1B2E4B" stroke-width="2.5"/>
+    <circle cx="64" cy="72" r="2.5" fill="#1B2E4B"/>
+
+    <!-- Rear wheel -->
+    <circle cx="88" cy="72" r="10" fill="none" stroke="#1B2E4B" stroke-width="2.5"/>
+    <circle cx="88" cy="72" r="2.5" fill="#1B2E4B"/>
+
+  </g>
+
+  <!-- ===== DIVIDER ===== -->
+  <line x1="120" y1="15" x2="120" y2="78"
+        stroke="#C9B99A" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- ===== WORDMARK ===== -->
+
+  <!-- "bebé" -->
+  <text x="132" y="48"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="30"
+        font-weight="bold"
+        fill="#1B2E4B">beb&#233;</text>
+
+  <!-- "on board" -->
+  <text x="134" y="66"
+        font-family="Arial, 'Helvetica Neue', Helvetica, sans-serif"
+        font-size="11"
+        fill="#7D9B7A"
+        letter-spacing="4.5">ON BOARD</text>
+
+</svg>
