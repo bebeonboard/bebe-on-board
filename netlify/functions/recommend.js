@@ -13,8 +13,6 @@
  * you can replace require('node-fetch') with the native global fetch.
  */
 
-const fetch = require('node-fetch');
-
 exports.handler = async (event) => {
   if (event.httpMethod !== 'POST') {
     return { statusCode: 405, body: 'Method Not Allowed' };
